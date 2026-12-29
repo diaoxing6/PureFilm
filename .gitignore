@@ -1,0 +1,35 @@
+# macOS and Xcode local state
+.DS_Store
+._*
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.xccheckout
+*.xcscmblueprint
+
+# Builds and test output
+DerivedData/
+build/
+.build/
+*.app/
+*.xcarchive/
+*.xcresult/
+*.dSYM/
+*.dSYM.zip
+*.ipa
+*.log
+__pycache__/
+*.py[cod]
+
+# Local signing and credentials
+*.local.xcconfig
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+*.pem
+*.cer
+*.key
+*.keychain*
+.env
+.env.*

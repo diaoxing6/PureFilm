@@ -1,0 +1,17 @@
+Pure Film • sRGB profile credits
+
+Fujifilm Camera Profiles by Aaron Buchler (abpy)
+https://github.com/abpy/FujifilmCameraProfiles
+Commit b5a1f16abfb2759b337c83d69d9dc49470e7e518
+Source: cube lut/*_sRGB.cube (all 11 direct tables)
+License: CC BY-NC-SA 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Use noncommercially with attribution. Share adapted profiles under that same license.
+
+Changes in Pure Film: repackaged the original RGB nodes as binary RGBA Float32;
+added common input tone compensation to approximate a linear-contrast source
+for iPhone SDR preview and capture. The adapted profiles are CC BY-NC-SA 4.0.
+The upstream author states that the profile license does not extend to
+photographs taken with these profiles.
+The profile names identify the looks. No endorsement or affiliation with
+Fujifilm or Adobe is implied.

@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/abpy/FujifilmCameraProfiles",
+  "revision": "b5a1f16abfb2759b337c83d69d9dc49470e7e518",
+  "author": "Aaron Buchler (abpy)",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "gitBlobs": {
+    "cube lut/provia_sRGB.cube": "93422c15ae8fc5adb280e5329b5445c8fa8cdeb1",
+    "cube lut/velvia_sRGB.cube": "1ca3689aea6c91b7691c59e7b437a24e1c635c39",
+    "cube lut/astia_sRGB.cube": "99a7dc10334162793309b6611ceae779650a31d9",
+    "cube lut/classic chrome_sRGB.cube": "497e2468500316eed3f2410598771590597f407d",
+    "cube lut/pro neg std_sRGB.cube": "a182b451d6b04d6a170a1b2e6ff8b79e22827123",
+    "cube lut/pro neg hi_sRGB.cube": "eb31c06e50f337c7f4404ff6a69acd18d3bec3e3",
+    "cube lut/eterna_sRGB.cube": "012b332eda0f882a4b1183e50fb293978188a205",
+    "cube lut/reala ace_sRGB.cube": "c3bebb4d11d334a6d8b043261e3f745f19e0d89e",
+    "cube lut/classic neg_sRGB.cube": "7bde2ef75a3cb90dc107458a8a262f1622900862",
+    "cube lut/nostalgic neg_sRGB.cube": "0a73076485f80eff836561b8d7a746e18fdb2f4e",
+    "cube lut/bleach bypass_sRGB.cube": "bdd8f0542b20adb50074b5331a731079b90fff13"
+  }
+}

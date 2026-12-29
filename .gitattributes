@@ -1,0 +1,9 @@
+# Keep upstream profile data byte-for-byte identical to the manifest.
+*.cube -text
+*.pflut binary
+*.png binary
+*.swift text eol=lf
+*.py text eol=lf
+*.xcconfig text eol=lf
+*.pbxproj text eol=lf
+*.xcscheme text eol=lf

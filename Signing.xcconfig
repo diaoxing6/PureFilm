@@ -1,0 +1,4 @@
+// For a device build, select your own team and a unique app ID in Xcode.
+// A private config next to the project folder can override this example.
+PRODUCT_BUNDLE_IDENTIFIER = com.example.PureFilm
+#include? "../.PureFilm.local.xcconfig"
